@@ -1,0 +1,14 @@
+flowchart TD
+    A[Patient CSV files] --> B[Unity Catalog Volume]
+    B --> C[Auto Loader]
+    C --> D[Bronze raw admissions]
+    D --> E[Silver clean and masked]
+    E --> F[Gold department report]
+    E --> G[Gold diagnosis report]
+    E --> H[Gold monthly report]
+    E --> I[Gold payment report]
+    J[Daily schedule] --> K[Databricks Job]
+    L[File-arrival trigger] --> K
+    K --> M[Lakeflow Pipeline]
+    M --> C
+    K --> N[Validation Notebook]

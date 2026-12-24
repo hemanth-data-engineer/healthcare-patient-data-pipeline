@@ -1,0 +1,6 @@
+admission_id,patient_id,patient_name,phone,age,gender,city,department,diagnosis,admission_date,discharge_date,treatment_cost,payment_type,hospital_branch
+500001,200001,Patient 1,+91-9000000001,8,Male,Bangalore,Orthopedics,Fracture,2026-01-02,2026-01-04,5137,Card,BLR001
+500002,200002,Patient 2,+91-9000000002,15,Female,Chennai,Neurology,Stroke,2026-01-03,2026-01-06,5274,Insurance,CHN001
+500003,200003,Patient 3,+91-9000000003,22,Male,Mumbai,Pediatrics,Fever,2026-01-04,2026-01-08,5411,Cash,MUM001
+500004,200004,Patient 4,+91-9000000004,29,Female,Delhi,General Medicine,Diabetes,2026-01-05,2026-01-10,5548,Card,DEL001
+500005,200005,Patient 5,+91-9000000005,36,Male,Pune,Oncology,Cancer Treatment,2026-01-06,2026-01-12,5685,Insurance,PUN001
